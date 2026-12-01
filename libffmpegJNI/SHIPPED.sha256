@@ -1,0 +1,4 @@
+# libffmpegJNI.so as shipped in YancoTV for Android builds made after 2026-12-01.
+# abi  sha256 of the whole file  sha256 without .note.gnu.build-id (llvm-objcopy --remove-section)
+arm64-v8a  0c6bdc49062607d66cbd9b56e561b821abc27ff7e40d2e6e1cc11de0c5b64184  ac6bb99750ce53bdcbfcaa30ab547a7028885e48abd1d0dcb11ddf05d91b8a17
+armeabi-v7a  e081e30a5c10217a60c84804306b72177f78653553d8ef14019acf8a7e5ae4f0  0bdfb0cb98b62e1cad8331b5659e9848279a07c2910ab597acac10e9dc179f7c
